@@ -41,11 +41,11 @@ Contiene información completa sobre:
 
 | Rol | Integrante | Responsabilidad |
 |-----|-------------|-----------------|
-| **Project Manager / Coordinador** | (Nombre) | Supervisión general, integración y entrega final |
-| **Data Engineer** | (Nombre) | Limpieza y estructuración de datos (Notebook 1) |
-| **Data Analyst** | (Nombre) | Cálculo de métricas y generación de insights (Notebook 2) |
-| **Data Visualizer** | (Nombre) | Creación de visualizaciones y dashboards (Notebook 4) |
-| **Documentation & QA** | (Nombre) | Redacción, revisión y control de calidad del proyecto |
+| **Project Manager / Coordinador** | (Eddy Disla) | Supervisión general, integración y entrega final |
+| **Data Engineer** | (Albin Lopez) | Limpieza y estructuración de datos (Notebook 1) |
+| **Data Analyst** | (José Peralta) | Cálculo de métricas y generación de insights (Notebook 2) |
+| **Data Visualizer** | (Angel Grullon) | Creación de visualizaciones y dashboards (Notebook 4) |
+| **Documentation & QA** | (Gregory Antonio) | Redacción, revisión y control de calidad del proyecto |
 
 ---
 
