@@ -72,12 +72,7 @@ Mac/Linux:
 source .venv/bin/activate
 ```
 
-### 4️⃣ Instalar dependencias
-```bash
-pip install -r requirements.txt
-```
-
-### 5️⃣ Ejecutar los notebooks
+### 4️⃣ Ejecutar los notebooks
 ```bash
 jupyter notebook
 ```
@@ -111,7 +106,7 @@ jupyter notebook
 
 ## 📸 Ejemplo de Visualización
 
-*(Se agregarán imágenes de las gráficas generadas una vez completadas las etapas de análisis y visualización.)*
+![app](https://github.com/user-attachments/assets/52b70e45-6d01-404f-95c5-940b407734db)
 
 ---
 
