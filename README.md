@@ -53,7 +53,7 @@ Contiene información completa sobre:
 
 ### 1️⃣ Clonar el repositorio
 ```bash
-git clone https://github.com/usuario/F1Analyzer.git
+git clone https://github.com/salcedofundesteam/F1analyzer-RD15-SIC.git
 cd F1Analyzer
 ```
 
